@@ -1,0 +1,51 @@
+{
+  "format": "GDBP",
+  "version": 1,
+  "name": "Purple Tower",
+  "notes": "Test blueprint: sits on the ground",
+  "anchor": "ground",
+  "colors": {
+    "stone":  { "rgb": "#3B2A6B" },
+    "trim":   { "rgb": "#8A5CF6" },
+    "window": { "rgb": "#140A2E" },
+    "glow":   { "rgb": "#FF6BFF", "opacity": 0.6, "blending": true }
+  },
+  "variation": { "default": 0.15, "rotate": 6, "scale": 0.1, "shift": 0.1, "bright": 0.12 },
+  "parts": [
+    {
+      "name": "tower", "layer": "B2", "col": "stone", "vary": false,
+      "items": [
+        { "t": "rect", "x": -3, "y": 0, "w": 6, "h": 10 },
+        { "t": "rect", "x": -3, "y": 0, "w": 6, "h": 10, "mode": "outline", "thick": 0.25, "col": "trim", "z": 2 },
+        { "t": "repeat", "n": 3, "dy": 3, "y": 1.5, "items": [
+          { "t": "rect", "x": -1.75, "y": 0, "w": 1.2, "h": 1.8, "col": "window", "z": 1 },
+          { "t": "rect", "x": 0.55, "y": 0, "w": 1.2, "h": 1.8, "col": "window", "z": 1 }
+        ]},
+        { "t": "rect", "x": -3.6, "y": 10, "w": 7.2, "h": 0.6, "col": "trim", "z": 2 },
+        { "t": "rect", "x": -2.6, "y": 10.6, "w": 5.2, "h": 0.8 },
+        { "t": "rect", "x": -1.65, "y": 11.4, "w": 3.3, "h": 0.8 },
+        { "t": "rect", "x": -0.7, "y": 12.2, "w": 1.4, "h": 0.8 },
+        { "t": "line", "x1": -3.6, "y1": 10.6, "x2": 0, "y2": 13.6, "thick": 0.3, "col": "trim", "z": 2 },
+        { "t": "line", "x1": 3.6, "y1": 10.6, "x2": 0, "y2": 13.6, "thick": 0.3, "col": "trim", "z": 2 }
+      ]
+    },
+    {
+      "name": "glow", "layer": "B3", "col": "glow",
+      "items": [
+        { "t": "circle", "x": 0, "y": 14.4, "r": 0.7 },
+        { "t": "circle", "x": 0, "y": 14.4, "r": 1.4, "fill": false, "thick": 0.15 },
+        { "t": "repeat", "n": 3, "dy": 3, "y": 1.3, "vary": false, "items": [
+          { "t": "rect", "x": -1.95, "y": 0, "w": 1.6, "h": 2.2 },
+          { "t": "rect", "x": 0.35, "y": 0, "w": 1.6, "h": 2.2 }
+        ]}
+      ]
+    },
+    {
+      "name": "sparkles", "layer": "T1", "col": "glow",
+      "items": [
+        { "t": "scatter", "x": -6, "y": 2, "w": 12, "h": 14, "count": 24, "id": 211,
+          "s": [0.12, 0.3], "rot": 45, "seed": 7 }
+      ]
+    }
+  ]
+}

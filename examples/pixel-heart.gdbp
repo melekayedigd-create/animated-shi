@@ -1,0 +1,74 @@
+{
+ "format": "GDBP",
+ "version": 1,
+ "name": "Heart",
+ "notes": "32x28 pixels, 2 colors",
+ "colors": {
+  "p0": {
+   "rgb": "#BC54EE"
+  },
+  "p1": {
+   "rgb": "#AA3CE6"
+  }
+ },
+ "variation": {
+  "default": 0
+ },
+ "parts": [
+  {
+   "name": "art",
+   "layer": "B2",
+   "vary": false,
+   "items": [
+    {
+     "t": "pixels",
+     "x": 0,
+     "y": 0,
+     "px": 0.25,
+     "rows": [
+      "................................",
+      "................................",
+      ".......bbbbb........bbbbb.......",
+      ".....bbabbbbbb....bbabbbbab.....",
+      "....babbbbbbbbb..babbbbbbbbb....",
+      "...babbbaaaabbbbbbbbbbbbbbbbb...",
+      "...bbbbaaaaaabbbbbbbbbbbbbbbbb..",
+      "..babbbaaaaaabbbbbbbbbbbbbbbbb..",
+      "..bbbbbaaaaaabbbbbbbbbbbbbbbba..",
+      "..bbbbbaaaaabbbbbbbbbbbbbbbbba..",
+      "..bbbbbbaaabbbbbbbbbbbbbbbbbbab.",
+      "..bbbbbbbbbbbbbbbbbbbbbbbbbbbb..",
+      "...abbbbbbbbbbbbbbbbbbbbbbbbbb..",
+      "...bbbbbbbbbbbbbbbbbbbbbbbbbab..",
+      "....bbbbbbbbbbbbbbbbbbbbbbbab...",
+      ".....bbbbbbbbbbbbbbbbbbbbbab....",
+      "......bbbbbbbbbbbbbbbbbbbbb.....",
+      ".......bbbbbbbbbbbbbbbbbab......",
+      "........bbbbbbbbbbbbbbbab.......",
+      ".........bbbbbbbbbbbbbab........",
+      "..........bbbbbbbbbbbab.........",
+      "...........bbbbbbbbbab..........",
+      "............bbbbbbbbb...........",
+      ".............bbbbbbb............",
+      ".............babbbb.............",
+      "..............babb..............",
+      "...............bb...............",
+      "................................"
+     ],
+     "pal": {
+      "a": "p0",
+      "b": "p1"
+     }
+    }
+   ]
+  }
+ ],
+ "reference": {
+  "png": "iVBORw0KGgoAAAANSUhEUgAAAEAAAAA4CAYAAABNGP5yAAABuklEQVR4Xu2Z3VFDIRBGo2MTWottaDk+WI62YS1ahg4PzDgE2I/9YyGcV+7AfoeFJDeXy+FwuGXupOE/nr9/W3O8fj2J589YrcMqsFeMpgyPdYYEcAoqQbrCa53EfXPLCjSKSlDzUOMo6DyQAHQylNZ8Xuv8hxSgXVTrUvNap6R7B6BFvbw/Xk38+fYDNUS6E9B1JLTunqYAtKha+AwqwYuaBPII9OiFT1DjEagKQHYfDYc+50Etl6gDduAIsPrCE5XyGJwO4O4U+hGHPjcLtoAEFY4aj4BIQE/CCuETDxq7sErYGuIOWJ0rAcgLi5Up850OWHk3NagK2PUYqP8c3oHmEditC1p5unfALhJ6OchLcHUJVP2kgAQ1SVSQuiEBK0pAwieG/hrLIO8MZ4EGz8AdsCssAaOWveDUxRIQ8U7ghE+wBUSSwA0vFhBBgiS8ioCZEqTh1QTMkKARXlWApwSt8OoCPCRohjcRYClBO7yZAAsJFuFNBWhKsApvLkBDgmV4FwESCdbh3QRERvRbYITR3Rx9noubgJGj4BV+yhGgwlHj2rh2QKYV0jv8lA5oSZgRPgSRX7DeBH90RKxmLvxdBQAAAABJRU5ErkJggg==",
+  "x": 0,
+  "y": 0,
+  "w": 8.0,
+  "h": 7.0,
+  "opacity": 0.35
+ }
+}

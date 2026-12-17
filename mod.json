@@ -1,0 +1,15 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "myriam.blueprint-builder",
+	"name": "Blueprint Builder",
+	"version": "v1.1.0",
+	"developer": "Myriam",
+	"description": "Build things in the editor from .gdbp blueprint files made from your images, with groups and triggers.",
+	"tags": ["editor", "utility"]
+}
